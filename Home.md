@@ -1,8 +1,9 @@
 The Unity Performance Benchmark Reporter enables the comparison of performance metric baselines and subsequent performance metrics (as generated using the Unity Test Runner with the Unity Performance Testing package) in an html report utilizing graphical visualizations.
 
+## What You'll Need
 Here are the tools you'll need to start running performance tests, establishing one or more performance metric baselines, and running subsequent performance tests to compare them as you make changes to your Game, code, SDK, driver, etc., to esure you can detect performance metric regressions they may have introduced.
 
-1. One or more Performance Tests written in the  [Unity Test Runner](https://docs.unity3d.com/Manual/testing-editortestsrunner.html) framework. 
+1. Performance Tests written in the  [Unity Test Runner](https://docs.unity3d.com/Manual/testing-editortestsrunner.html) framework. 
 
 
 ![Unity Performance Benchmark Components](https://github.com/Unity-Technologies/PerformanceBenchmarkReporter/blob/master/UnityPerformanceBenchmarkComponents.png)
