@@ -71,14 +71,14 @@ Optional parameters
     - Nanosecond, Microsecond, Millisecond, Second, Byte, Kilobyte, Megabyte, Gigabyte
 - **aggregationType** : Preferred aggregation (default is median)
 - **percentile** : If aggregationType is Percentile, the percentile value used for the aggregation. i.e 0.95.
-- **threshold** : Threshold used for regression detection. If current sample value is over the threshold different from the baseline results, the result is concidered as a regression or a progression. Default value is 0.15f.
-- **increaseIsBetter** : Defines if an increase in the measurement value is concidered as a progression (better) or a regression. Default is false.
+- **increaseIsBetter** : Defines if an increase in the measurement value is considered as a progression (better) or a regression. Default is false.
+- **threshold** : Threshold used for regression detection. If the current sample value is outside of this threshold (plus or minus, depending on the value of increaseIsBetter) from the baseline results, the result is considered a regression or a progression. Default value is 0.15f.
 
-If unspecified a default SampleGroupDefinition will be used with the name of "Measure.Scope", it is recommended to specify a name that is descriptive of what it is measuring.
+If unspecified a default SampleGroupDefinition will be used with the name of "Measure.Scope", it is recommended to specify a name that is descriptive of what it is being measured.
 
 ## Taking measurements
 
-Preferred way is to use `Measure.Method` or `Measure.Frames`. They both do a couple of warmup iterations which are then used to decide how many iterations per measurement should be used.
+The preferred way is to use `Measure.Method` or `Measure.Frames`. They both do a couple of warmup iterations which are then used to decide how many iterations per measurement should be used.
 
 **MethodMeasurement Method()**
 
