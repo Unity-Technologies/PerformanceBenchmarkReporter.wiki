@@ -1,19 +1,33 @@
-# H1
-## H2
-### H3
-#### H4
-##### H5
-###### H6
+##### Table of Contents  
+<a href="#intro">Intro</a>
+<br>
+<a href="#whatyouneed">What You'll Need</a>
+<br>
+<a href="#components">Unity Performance Benchmark Components</a>
+
+---
+<a name="intro"></a>
+## Intro
 <img align="right" alt="Unity Performance Benchmark Report" src="https://github.com/Unity-Technologies/PerformanceBenchmarkReporter/blob/2018.2/UnityPerformanceBenchmarkReport.png" width="60%">The Unity Performance Benchmark Reporter enables the comparison of performance metric baselines and subsequent performance metrics (as generated using the Unity Test Runner with the Unity Performance Testing package) in an html report utilizing graphical visualizations.
 
 Unity Partners and Developers that want to establish performance metric baselines prior to changing their game, code, SDK, driver, etc, can leverage this reporter along with the Unity Test Runner framework and the Unity Performance Testing Extension. As changes are made in your code during development, you can gather these performance metrics iteratively with performance tests and compare the results against the baseline with the Unity Performance Benchmark Reporter to help detect performance regressions introduced by the changes.
 
+<a name="whatyouneed"></a>
 ## What You'll Need
 Here are the tools you'll need to start running Unity performance tests, collecting metrics, establishing one or more performance metric baselines, and running subsequent performance tests to compare them as you make changes to your code.
 
-1. **Performance Tests** written in the  <a href="https://docs.unity3d.com/Manual/testing-editortestsrunner.html" target="_blank">Unity Test Runner</a> framework using the [Unity Performance Testing Extension](https://github.com/Unity-Technologies/PerformanceBenchmarkReporter/wiki/Unity-Performance-Testing-Extension) package. 
-    *  The [XRAutomatedTests](https://github.com/Unity-Technologies/XRAutomatedTests) GitHub repo contains a sample performance benchmark Unity project in the PerformanceTests/UnityPerformanceBenchmark subdirectory. This sample project uses the Unity Test Runner framework and the Unity Performance Testing Extension package. Feel free to start with this project, or use it to inspire your own performance test for your specific context.
+**1. Performance Tests** written in the  <a href="https://docs.unity3d.com/Manual/testing-editortestsrunner.html">Unity Test Runner</a> framework using the [Unity Performance Testing Extension](https://github.com/Unity-Technologies/PerformanceBenchmarkReporter/wiki/Unity-Performance-Testing-Extension) package. 
+ 
+ The [XRAutomatedTests](https://github.com/Unity-Technologies/XRAutomatedTests) project contains a sample performance benchmark Unity project in the `PerformanceTests/UnityPerformanceBenchmark` subdirectory. [Download the latest released](https://github.com/Unity-Technologies/XRAutomatedTests/releases) sample project from the branch/release that corresponds to the major/minor version of Unity you'll be testing against (currently 2018.1 and forward is supported).
+ 
+ This sample project uses the Unity Test Runner framework and the Unity Performance Testing Extension package. Feel free to start with this project, or use it to inspire your own performance test for your specific context.
 
+**2. Unity Performance Benchmark Reporter**  
 
+ That's project you're on right now. [Download the latest release](https://github.com/Unity-Technologies/PerformanceBenchmarkReporter/releases) (or clone and build the source if you desire) from the branch/release that corresponds to the major/minor version of Unity you'll be testing against (currently 2018.1 and forward is supported).
+
+<a name="components"></a>
+## Unity Performance Benchmark Components
+The image below illustrates the components used to run performance tests and collect metrics with the Unity Test Runner framework and Performance Testing Extension plugin, then establish baseline performance metrics against subsequent metric collection.
 
 ![Unity Performance Benchmark Components](https://github.com/Unity-Technologies/PerformanceBenchmarkReporter/blob/master/UnityPerformanceBenchmarkComponents.png)
