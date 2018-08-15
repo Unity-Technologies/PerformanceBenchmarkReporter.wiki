@@ -28,6 +28,6 @@ Here are the tools you'll need to start running Unity performance tests, collect
 
 <a name="components"></a>
 ## Unity Performance Benchmark Components
-The image below illustrates the components used to run performance tests and collect metrics with the Unity Test Runner framework and Performance Testing Extension plugin, then establish baseline performance metrics against subsequent metric collection.
+The image below illustrates the components used to run performance tests and collect metrics with the Unity Test Runner framework and Performance Testing Extension package, then establish baseline performance metrics against subsequent metric collection.
 
 ![Unity Performance Benchmark Components](https://github.com/Unity-Technologies/PerformanceBenchmarkReporter/blob/master/UnityPerformanceBenchmarkComponents.png)
