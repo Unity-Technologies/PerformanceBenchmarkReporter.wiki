@@ -16,13 +16,15 @@ Unity Partners and Developers that want to establish performance metric baseline
 ## What You'll Need
 Here are the tools you'll need to start running Unity performance tests, collecting metrics, establishing one or more performance metric baselines, and running subsequent performance tests to compare them as you make changes to your code.
 
-**1. Performance Tests** written in the  <a href="https://docs.unity3d.com/Manual/testing-editortestsrunner.html">Unity Test Runner</a> framework using the [Unity Performance Testing Extension](https://github.com/Unity-Technologies/PerformanceBenchmarkReporter/wiki/Unity-Performance-Testing-Extension) package. 
+**1. Unity Installation** version 2018.1 or forward is supportd by the Unity Performance Test Extension.
+
+**2. Performance Tests** written in the  <a href="https://docs.unity3d.com/Manual/testing-editortestsrunner.html">Unity Test Runner</a> framework using the [Unity Performance Testing Extension](https://github.com/Unity-Technologies/PerformanceBenchmarkReporter/wiki/Unity-Performance-Testing-Extension) package. 
  
  The [XRAutomatedTests](https://github.com/Unity-Technologies/XRAutomatedTests) project contains a sample performance benchmark Unity project in the `PerformanceTests/UnityPerformanceBenchmark` subdirectory. [Download the latest released](https://github.com/Unity-Technologies/XRAutomatedTests/releases) sample project from the branch/release that corresponds to the major/minor version of Unity you'll be testing against (currently 2018.1 and forward is supported).
  
  This sample project uses the Unity Test Runner framework and the Unity Performance Testing Extension. Feel free to start with this project, or use it to inspire your own performance test for your specific context.
 
-**2. Unity Performance Benchmark Reporter**  
+**3. Unity Performance Benchmark Reporter**  
 
  That's project you're on right now. [Download the latest release](https://github.com/Unity-Technologies/PerformanceBenchmarkReporter/releases) (or clone and build the source if you desire) from the branch/release that corresponds to the major/minor version of Unity you'll be testing against (currently 2018.1 and forward is supported).
 
