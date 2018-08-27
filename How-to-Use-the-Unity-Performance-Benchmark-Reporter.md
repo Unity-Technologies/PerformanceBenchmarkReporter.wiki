@@ -2,7 +2,8 @@ The Unity Performance Benchmark Reporter is built as a .NET Core 2.X assembly so
 
 >`dotnet UnityPerformanceBenchmarkReporter.dll --baseline=D:\UnityPerf\baseline.xml --results=D:\UnityPerf\results  --reportdirpath=d:\UnityPerf`
 
-In the example above, we're passing the assembly
+After the reporter runs, a directory named `UnityPerformanceBenchmark` will be created with an html report and supporting .css, .js, and image files in it. Open the html report to view visualizations of the performance metrics captures in the .xml result files.
+
 * `--results` the path to a directory where we have one or more non-baseline result `.xml` files to be included in the html report. 
  
     _At least one `--results` value must be passed to the UnityPerformanceBenchmarkReporter.dll assembly._ This is the only requied field.
