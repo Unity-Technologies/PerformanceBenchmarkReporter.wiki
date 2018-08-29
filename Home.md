@@ -26,7 +26,7 @@ Here are the tools you'll need to start running Unity performance tests, collect
 
 **3. Unity Performance Benchmark Reporter**  
 
- That's project you're on right now. [Download the latest release](https://github.com/Unity-Technologies/PerformanceBenchmarkReporter/releases) (or clone and build the source if you desire) from the branch/release that corresponds to the major/minor version of Unity you'll be testing against (currently 2018.1 and forward is supported).
+ That's the GitHib repo you're on right now. [Download the latest release](https://github.com/Unity-Technologies/PerformanceBenchmarkReporter/releases) (or clone and build the source if you desire) from the branch/release that corresponds to the major/minor version of Unity you'll be testing against (currently 2018.1 and forward is supported).
 
 <a name="components"></a>
 # Unity Performance Benchmark Components
