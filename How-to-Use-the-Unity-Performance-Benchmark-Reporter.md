@@ -4,6 +4,8 @@ The Unity Performance Benchmark Reporter is built as a .NET Core 2.x assembly so
 
 After the reporter runs, a directory named `UnityPerformanceBenchmark` will be created with an html report and supporting .css, .js, and image files in it. Open the html report to view visualizations of the performance metrics captures in the .xml result files.
 
+## Command Line Options
+
 * `--results` the path to a directory where we have one or more non-baseline result `.xml` files to be included in the html report. 
  
     _At least one `--results` value must be passed to the UnityPerformanceBenchmarkReporter.dll assembly._ This is the only requied field.
@@ -16,22 +18,4 @@ After the reporter runs, a directory named `UnityPerformanceBenchmark` will be c
 
 * `--reportdirpath` the path to a directory where the reporter will create the performance benchmark report. This is created in a `UnityPerformanceBenchmark` subdirectory. 
     
-    If the report location is not specified, the `UnityPerformanceBenchmark` subdirectory will be created in the working directory that the `UnityPerformanceBenchmarkReporter.dll` was invoked.
- 
-Here is the full output of running 
-
->`dotnet UnityPerformanceBenchmarkReporter.dll --help`
-
-`Usage is:                                                                                 `
-<br>`  -?, --help, -h             Prints out the options.                                      `
-<br><br>&nbsp;&nbsp;&nbsp;&nbsp;`      --results=VALUE                                                        `
-<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`REQUIRED - Path to a test result XML filename or`
-<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`directory. Directories are searched resursively.           `
-<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`You can repeat this option with multiple result            `
-<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`file or directory paths.                                   `
-<br><br>&nbsp;&nbsp;&nbsp;&nbsp;`--baseline[=VALUE]                                                         `
-<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`OPTIONAL - Path to a baseline XML filename               `
-<br><br>&nbsp;&nbsp;&nbsp;&nbsp;`--reportdirpath[=VALUE]                                                             `
-<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`OPTIONAL - Path to directory where the                       `
-<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`UnityPerformanceBenchmark report will be written.`
-<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Default is current working directory.    
+    If the report location is not specified, the `UnityPerformanceBenchmark` subdirectory will be created in the working directory that the `UnityPerformanceBenchmarkReporter.dll` was invoked. 
