@@ -8,7 +8,7 @@ After the reporter runs, a directory named `UnityPerformanceBenchmark` will be c
 
 * `--results` the path to a directory where we have one or more non-baseline result `.xml` files to be included in the html report. 
  
-    _At least one `--results` value must be passed to the UnityPerformanceBenchmarkReporter.dll assembly._ This is the only requied field.
+    At least one `--results` value must be passed to the UnityPerformanceBenchmarkReporter.dll assembly._ This is the only requied field.
 
     This command line option also can be used to specify the path to a single `.xml` non-baseline result file. Additionally, you can specify several directories or files by repeating the option like this:
 
