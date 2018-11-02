@@ -1,4 +1,4 @@
-The Unity Performance Benchmark Reporter is built as a .NET Core 2.x assembly so that it is compatible to run across different .NET supported platforms (Windows, OSX, etc). Therefore in order to run it, you'll need ensure you have installed the [.NET Core 2.x SDK](https://www.microsoft.com/net/download/dotnet-core/2.0). Executing the Unity Performance Benchmark reporter entails invoking the assembly with the `dotnet` command like this:
+The Unity Performance Benchmark Reporter is built as a .NET Core 2.x assembly so that it is compatible to run across different .NET supported platforms (Windows, OSX, etc). Therefore in order to run it, you'll need ensure you have installed the [.NET Core SDK](https://www.microsoft.com/net/download). Executing the Unity Performance Benchmark reporter entails invoking the assembly with the `dotnet` command like this:
 
 >`dotnet UnityPerformanceBenchmarkReporter.dll --baseline=D:\UnityPerf\baseline.xml --results=D:\UnityPerf\results  --reportdirpath=d:\UnityPerf`
 
